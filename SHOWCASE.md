@@ -1,24 +1,24 @@
 # SVG Studio — Showcase
 
-![SVG Studio poster](showcase/poster.png)
+![SVG Studio poster](docs/showcase/poster.png)
 
 ## Scene library
 
 Every scene template, rendered by the real SVG engine (not mockups). Each is a layered,
 editable SVG document with its own animation tracks.
 
-![Scene gallery](showcase/scene-gallery.png)
+![Scene gallery](docs/showcase/scene-gallery.png)
 
 ## Character studio
 
 One character definition generates nine poses and seven expressions as pure SVG, reused
 across scenes and episodes.
 
-![Character sheet](showcase/character-sheet.png)
+![Character sheet](docs/showcase/character-sheet.png)
 
 ---
 
-The `.svg` sources live next to the PNGs in [`docs/showcase/`](showcase). Regenerate
+The `.svg` sources live next to the PNGs in [`docs/showcase/`](docs/showcase). Regenerate
 everything (poster, gallery, character sheet) with:
 
 ```bash
