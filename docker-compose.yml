@@ -1,0 +1,58 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: svgstudio
+      POSTGRES_PASSWORD: svgstudio
+      POSTGRES_DB: svgstudio
+    ports: ["5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U svgstudio"]
+      interval: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]
+
+  api:
+    build: ./apps/api
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://svgstudio:svgstudio@db:5432/svgstudio
+      REDIS_URL: redis://redis:6379/0
+      RESVG_HELPER_PATH: /packages/renderer/rasterize.mjs
+    ports: ["8000:8000"]
+    volumes:
+      - ./storage:/app/storage
+      - ./packages/renderer:/packages/renderer:ro
+    depends_on:
+      db: { condition: service_healthy }
+      redis: { condition: service_started }
+
+  worker:
+    profiles: ["worker"]
+    build: ./apps/api
+    command: celery -A app.workers.celery_app worker --loglevel=info
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://svgstudio:svgstudio@db:5432/svgstudio
+      REDIS_URL: redis://redis:6379/0
+      JOB_RUNNER: celery
+    volumes:
+      - ./storage:/app/storage
+    depends_on: [api, redis]
+
+  web:
+    build:
+      context: ./apps/web
+      args:
+        NEXT_PUBLIC_API_URL: http://localhost:8000
+    environment:
+      NEXT_PUBLIC_API_URL: http://localhost:8000
+    ports: ["3000:3000"]
+    depends_on: [api]
+
+volumes:
+  pgdata:

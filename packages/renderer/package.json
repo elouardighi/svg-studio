@@ -1,0 +1,10 @@
+{
+  "name": "svg-studio-renderer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Batch SVG rasterization helper for SVG Studio (resvg).",
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}

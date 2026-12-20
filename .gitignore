@@ -1,0 +1,31 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# --- Node ---
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+
+# --- Runtime data ---
+storage/
+*.db
+*.sqlite3
+.env
+env.local
+*.log
+render-output/
+tmp/
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

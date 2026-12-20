@@ -1,0 +1,353 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs><linearGradient id="cs-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0716"/><stop offset="0.6" stop-color="#191029"/><stop offset="1" stop-color="#0a1a24"/></linearGradient><linearGradient id="cs-title" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><rect width="1920" height="1080" fill="url(#cs-bg)"/><rect x="0" y="0" width="6" height="150" fill="url(#cs-title)"/><text x="72" y="82" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#f2effa">Character studio</text><text x="72" y="116" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#9691ab">One definition, nine poses and seven expressions - generated as pure SVG, reused across episodes.</text><text x="72" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#6f6a82" letter-spacing="3">POSES</text><text x="72" y="610" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#6f6a82" letter-spacing="3">EXPRESSIONS</text><g><rect x="52" y="140" width="188" height="370" rx="18" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/><svg x="72" y="170" width="148" height="296" viewBox="0 0 200 400"><g transform="translate(100.0 390.0) scale(1.000 1.000) translate(0 -390)" id="cs-standing">
+  <g id="cs-standing-body">
+    <path d="M-16 300 L-22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M16 300 L22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M-40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-46 168 q46 -18 92 0 l14 118 q-60 22 -120 0 Z" fill="#b18cff"/>
+    <path d="M-46 168 q46 -18 92 0 l4 30 q-50 16 -100 0 Z" fill="#4fe3d0" opacity="0.85"/>
+    <path d="M-52 178 q-24 34 -14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <path d="M52 178 q24 34 14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <circle cx="-46" cy="252" r="13" fill="#f6d5b8"/>
+    <circle cx="46" cy="252" r="13" fill="#f6d5b8"/>
+  </g>
+  <g id="cs-standing-head" transform="translate(0 0)">
+    <rect x="-12" y="152" width="24" height="22" fill="#f6d5b8"/>
+    <ellipse cx="0" cy="110" rx="52" ry="58" fill="#f6d5b8"/>
+    <path d="M-56 96 q-6 114.4 10 124.8 l-4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M56 96 q6 114.4 -10 124.8 l4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M-52 94 q0 -65.0 52 -65.0 q52 0 52 65.0 q-20.8 -26.0 -52 -26.0 q-31.2 0 -52 26.0 Z" fill="#3d3d8f"/>
+    <path d="M-23 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M9 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M-11 142 q11 13 22 0" stroke="#1c1420" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+    <ellipse cx="32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+  </g>
+</g></svg><text x="126" y="514" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#9691ab">standing</text></g><g><rect x="256" y="140" width="188" height="370" rx="18" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/><svg x="276" y="170" width="148" height="296" viewBox="0 0 200 400"><g transform="translate(100.0 390.0) scale(1.000 1.000) translate(0 -390)" id="cs-walking">
+  <g id="cs-walking-body">
+    <path d="M-16 300 L-44 380" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M16 300 L48 380" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M-40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-46 168 q46 -18 92 0 l14 118 q-60 22 -120 0 Z" fill="#b18cff"/>
+    <path d="M-46 168 q46 -18 92 0 l4 30 q-50 16 -100 0 Z" fill="#4fe3d0" opacity="0.85"/>
+    <path d="M-52 178 q-24 34 -14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <path d="M52 178 q24 34 14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <circle cx="-46" cy="252" r="13" fill="#f6d5b8"/>
+    <circle cx="46" cy="252" r="13" fill="#f6d5b8"/>
+  </g>
+  <g id="cs-walking-head" transform="translate(0 0)">
+    <rect x="-12" y="152" width="24" height="22" fill="#f6d5b8"/>
+    <ellipse cx="0" cy="110" rx="52" ry="58" fill="#f6d5b8"/>
+    <path d="M-56 96 q-6 114.4 10 124.8 l-4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M56 96 q6 114.4 -10 124.8 l4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M-52 94 q0 -65.0 52 -65.0 q52 0 52 65.0 q-20.8 -26.0 -52 -26.0 q-31.2 0 -52 26.0 Z" fill="#3d3d8f"/>
+    <path d="M-23 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M9 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M-11 142 q11 13 22 0" stroke="#1c1420" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+    <ellipse cx="32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+  </g>
+</g></svg><text x="330" y="514" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#9691ab">walking</text></g><g><rect x="460" y="140" width="188" height="370" rx="18" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/><svg x="480" y="170" width="148" height="296" viewBox="0 0 200 400"><g transform="translate(100.0 390.0) scale(1.000 1.000) translate(0 -390)" id="cs-sitting">
+  <g id="cs-sitting-body">
+    <path d="M-16 300 q-20 40 10 44 L-40 372" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M16 300 q20 40 -10 44 L40 372" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M-40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-46 168 q46 -18 92 0 l14 118 q-60 22 -120 0 Z" fill="#b18cff"/>
+    <path d="M-46 168 q46 -18 92 0 l4 30 q-50 16 -100 0 Z" fill="#4fe3d0" opacity="0.85"/>
+    <path d="M-52 178 q-24 34 -14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <path d="M52 178 q24 34 14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <circle cx="-46" cy="252" r="13" fill="#f6d5b8"/>
+    <circle cx="46" cy="252" r="13" fill="#f6d5b8"/>
+  </g>
+  <g id="cs-sitting-head" transform="translate(0 0)">
+    <rect x="-12" y="152" width="24" height="22" fill="#f6d5b8"/>
+    <ellipse cx="0" cy="110" rx="52" ry="58" fill="#f6d5b8"/>
+    <path d="M-56 96 q-6 114.4 10 124.8 l-4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M56 96 q6 114.4 -10 124.8 l4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M-52 94 q0 -65.0 52 -65.0 q52 0 52 65.0 q-20.8 -26.0 -52 -26.0 q-31.2 0 -52 26.0 Z" fill="#3d3d8f"/>
+    <path d="M-23 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M9 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M-11 142 q11 13 22 0" stroke="#1c1420" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+    <ellipse cx="32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+  </g>
+</g></svg><text x="534" y="514" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#9691ab">sitting</text></g><g><rect x="664" y="140" width="188" height="370" rx="18" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/><svg x="684" y="170" width="148" height="296" viewBox="0 0 200 400"><g transform="translate(100.0 390.0) scale(1.000 1.000) translate(0 -390)" id="cs-talking">
+  <g id="cs-talking-body">
+    <path d="M-16 300 L-22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M16 300 L22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M-40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-46 168 q46 -18 92 0 l14 118 q-60 22 -120 0 Z" fill="#b18cff"/>
+    <path d="M-46 168 q46 -18 92 0 l4 30 q-50 16 -100 0 Z" fill="#4fe3d0" opacity="0.85"/>
+    <path d="M-52 178 q-24 34 -14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <path d="M52 178 q30 10 28 -30" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <circle cx="-46" cy="252" r="13" fill="#f6d5b8"/>
+    <circle cx="46" cy="252" r="13" fill="#f6d5b8"/>
+  </g>
+  <g id="cs-talking-head" transform="translate(0 0)">
+    <rect x="-12" y="152" width="24" height="22" fill="#f6d5b8"/>
+    <ellipse cx="0" cy="110" rx="52" ry="58" fill="#f6d5b8"/>
+    <path d="M-56 96 q-6 114.4 10 124.8 l-4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M56 96 q6 114.4 -10 124.8 l4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M-52 94 q0 -65.0 52 -65.0 q52 0 52 65.0 q-20.8 -26.0 -52 -26.0 q-31.2 0 -52 26.0 Z" fill="#3d3d8f"/>
+    <path d="M-23 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M9 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M-11 142 q11 13 22 0" stroke="#1c1420" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+    <ellipse cx="32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+  </g>
+</g></svg><text x="738" y="514" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#9691ab">talking</text></g><g><rect x="868" y="140" width="188" height="370" rx="18" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/><svg x="888" y="170" width="148" height="296" viewBox="0 0 200 400"><g transform="translate(100.0 390.0) scale(1.000 1.000) translate(0 -390)" id="cs-happy">
+  <g id="cs-happy-body">
+    <path d="M-16 300 L-22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M16 300 L22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M-40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-46 168 q46 -18 92 0 l14 118 q-60 22 -120 0 Z" fill="#b18cff"/>
+    <path d="M-46 168 q46 -18 92 0 l4 30 q-50 16 -100 0 Z" fill="#4fe3d0" opacity="0.85"/>
+    <path d="M-52 178 q-24 34 -14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <path d="M52 178 q34 -6 40 -58" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <circle cx="-46" cy="252" r="13" fill="#f6d5b8"/>
+    <circle cx="46" cy="120" r="13" fill="#f6d5b8"/>
+  </g>
+  <g id="cs-happy-head" transform="translate(0 0)">
+    <rect x="-12" y="152" width="24" height="22" fill="#f6d5b8"/>
+    <ellipse cx="0" cy="110" rx="52" ry="58" fill="#f6d5b8"/>
+    <path d="M-56 96 q-6 114.4 10 124.8 l-4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M56 96 q6 114.4 -10 124.8 l4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M-52 94 q0 -65.0 52 -65.0 q52 0 52 65.0 q-20.8 -26.0 -52 -26.0 q-31.2 0 -52 26.0 Z" fill="#3d3d8f"/>
+    <path d="M-23 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M9 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M-11 142 q11 13 22 0" stroke="#1c1420" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+    <ellipse cx="32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+  </g>
+</g></svg><text x="942" y="514" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#9691ab">happy</text></g><g><rect x="1072" y="140" width="188" height="370" rx="18" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/><svg x="1092" y="170" width="148" height="296" viewBox="0 0 200 400"><g transform="translate(100.0 390.0) scale(1.000 1.000) translate(0 -390)" id="cs-sad">
+  <g id="cs-sad-body">
+    <path d="M-16 300 L-22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M16 300 L22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M-40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-46 168 q46 -18 92 0 l14 118 q-60 22 -120 0 Z" fill="#b18cff"/>
+    <path d="M-46 168 q46 -18 92 0 l4 30 q-50 16 -100 0 Z" fill="#4fe3d0" opacity="0.85"/>
+    <path d="M-52 178 q-10 42 2 76" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <path d="M52 178 q10 42 -2 76" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <circle cx="-46" cy="252" r="13" fill="#f6d5b8"/>
+    <circle cx="46" cy="252" r="13" fill="#f6d5b8"/>
+  </g>
+  <g id="cs-sad-head" transform="translate(0 0)">
+    <rect x="-12" y="152" width="24" height="22" fill="#f6d5b8"/>
+    <ellipse cx="0" cy="110" rx="52" ry="58" fill="#f6d5b8"/>
+    <path d="M-56 96 q-6 114.4 10 124.8 l-4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M56 96 q6 114.4 -10 124.8 l4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M-52 94 q0 -65.0 52 -65.0 q52 0 52 65.0 q-20.8 -26.0 -52 -26.0 q-31.2 0 -52 26.0 Z" fill="#3d3d8f"/>
+    <path d="M-23 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M9 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M-11 142 q11 13 22 0" stroke="#1c1420" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+    <ellipse cx="32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+  </g>
+</g></svg><text x="1146" y="514" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#9691ab">sad</text></g><g><rect x="1276" y="140" width="188" height="370" rx="18" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/><svg x="1296" y="170" width="148" height="296" viewBox="0 0 200 400"><g transform="translate(100.0 390.0) scale(1.000 1.000) translate(0 -390)" id="cs-surprised">
+  <g id="cs-surprised-body">
+    <path d="M-16 300 L-22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M16 300 L22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M-40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-46 168 q46 -18 92 0 l14 118 q-60 22 -120 0 Z" fill="#b18cff"/>
+    <path d="M-46 168 q46 -18 92 0 l4 30 q-50 16 -100 0 Z" fill="#4fe3d0" opacity="0.85"/>
+    <path d="M-52 178 q-24 34 -14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <path d="M52 178 q24 34 14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <circle cx="-46" cy="252" r="13" fill="#f6d5b8"/>
+    <circle cx="46" cy="252" r="13" fill="#f6d5b8"/>
+  </g>
+  <g id="cs-surprised-head" transform="translate(0 0)">
+    <rect x="-12" y="152" width="24" height="22" fill="#f6d5b8"/>
+    <ellipse cx="0" cy="110" rx="52" ry="58" fill="#f6d5b8"/>
+    <path d="M-56 96 q-6 114.4 10 124.8 l-4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M56 96 q6 114.4 -10 124.8 l4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M-52 94 q0 -65.0 52 -65.0 q52 0 52 65.0 q-20.8 -26.0 -52 -26.0 q-31.2 0 -52 26.0 Z" fill="#3d3d8f"/>
+    <path d="M-23 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M9 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M-11 142 q11 13 22 0" stroke="#1c1420" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+    <ellipse cx="32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+  </g>
+</g></svg><text x="1350" y="514" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#9691ab">surprised</text></g><g><rect x="1480" y="140" width="188" height="370" rx="18" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/><svg x="1500" y="170" width="148" height="296" viewBox="0 0 200 400"><g transform="translate(100.0 390.0) scale(1.000 1.000) translate(0 -390)" id="cs-thinking">
+  <g id="cs-thinking-body">
+    <path d="M-16 300 L-22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M16 300 L22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M-40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-46 168 q46 -18 92 0 l14 118 q-60 22 -120 0 Z" fill="#b18cff"/>
+    <path d="M-46 168 q46 -18 92 0 l4 30 q-50 16 -100 0 Z" fill="#4fe3d0" opacity="0.85"/>
+    <path d="M-52 178 q-24 34 -14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <path d="M52 178 q22 10 8 -40" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <circle cx="-46" cy="252" r="13" fill="#f6d5b8"/>
+    <circle cx="46" cy="252" r="13" fill="#f6d5b8"/>
+  </g>
+  <g id="cs-thinking-head" transform="translate(0 0)">
+    <rect x="-12" y="152" width="24" height="22" fill="#f6d5b8"/>
+    <ellipse cx="0" cy="110" rx="52" ry="58" fill="#f6d5b8"/>
+    <path d="M-56 96 q-6 114.4 10 124.8 l-4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M56 96 q6 114.4 -10 124.8 l4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M-52 94 q0 -65.0 52 -65.0 q52 0 52 65.0 q-20.8 -26.0 -52 -26.0 q-31.2 0 -52 26.0 Z" fill="#3d3d8f"/>
+    <path d="M-23 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M9 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M-11 142 q11 13 22 0" stroke="#1c1420" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+    <ellipse cx="32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+  </g>
+</g></svg><text x="1554" y="514" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#9691ab">thinking</text></g><g><rect x="1684" y="140" width="188" height="370" rx="18" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/><svg x="1704" y="170" width="148" height="296" viewBox="0 0 200 400"><g transform="translate(100.0 390.0) scale(1.000 1.000) translate(0 -390)" id="cs-waving">
+  <g id="cs-waving-body">
+    <path d="M-16 300 L-22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M16 300 L22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M-40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-46 168 q46 -18 92 0 l14 118 q-60 22 -120 0 Z" fill="#b18cff"/>
+    <path d="M-46 168 q46 -18 92 0 l4 30 q-50 16 -100 0 Z" fill="#4fe3d0" opacity="0.85"/>
+    <path d="M-52 178 q-24 34 -14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <path d="M52 178 q34 -6 40 -58" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <circle cx="-46" cy="252" r="13" fill="#f6d5b8"/>
+    <circle cx="46" cy="120" r="13" fill="#f6d5b8"/>
+  </g>
+  <g id="cs-waving-head" transform="translate(0 0)">
+    <rect x="-12" y="152" width="24" height="22" fill="#f6d5b8"/>
+    <ellipse cx="0" cy="110" rx="52" ry="58" fill="#f6d5b8"/>
+    <path d="M-56 96 q-6 114.4 10 124.8 l-4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M56 96 q6 114.4 -10 124.8 l4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M-52 94 q0 -65.0 52 -65.0 q52 0 52 65.0 q-20.8 -26.0 -52 -26.0 q-31.2 0 -52 26.0 Z" fill="#3d3d8f"/>
+    <path d="M-23 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M9 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M-11 142 q11 13 22 0" stroke="#1c1420" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+    <ellipse cx="32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+  </g>
+</g></svg><text x="1758" y="514" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#9691ab">waving</text></g><g><rect x="52" y="590" width="242" height="370" rx="18" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/><svg x="98" y="620" width="148" height="296" viewBox="0 0 200 400"><g transform="translate(100.0 390.0) scale(1.000 1.000) translate(0 -390)" id="cs-ex-neutral">
+  <g id="cs-ex-neutral-body">
+    <path d="M-16 300 L-22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M16 300 L22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M-40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-46 168 q46 -18 92 0 l14 118 q-60 22 -120 0 Z" fill="#b18cff"/>
+    <path d="M-46 168 q46 -18 92 0 l4 30 q-50 16 -100 0 Z" fill="#4fe3d0" opacity="0.85"/>
+    <path d="M-52 178 q-24 34 -14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <path d="M52 178 q24 34 14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <circle cx="-46" cy="252" r="13" fill="#f6d5b8"/>
+    <circle cx="46" cy="252" r="13" fill="#f6d5b8"/>
+  </g>
+  <g id="cs-ex-neutral-head" transform="translate(0 0)">
+    <rect x="-12" y="152" width="24" height="22" fill="#f6d5b8"/>
+    <ellipse cx="0" cy="110" rx="52" ry="58" fill="#f6d5b8"/>
+    <path d="M-56 96 q-6 114.4 10 124.8 l-4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M56 96 q6 114.4 -10 124.8 l4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M-52 94 q0 -65.0 52 -65.0 q52 0 52 65.0 q-20.8 -26.0 -52 -26.0 q-31.2 0 -52 26.0 Z" fill="#3d3d8f"/>
+    <circle cx="-16" cy="112" r="3.6" fill="#1c1420"/><circle cx="16" cy="112" r="3.6" fill="#1c1420"/>
+    <path d="M-8 142 q8 6 16 0" stroke="#1c1420" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+    <ellipse cx="32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+  </g>
+</g></svg><text x="172" y="964" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#9691ab">neutral</text></g><g><rect x="314" y="590" width="242" height="370" rx="18" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/><svg x="360" y="620" width="148" height="296" viewBox="0 0 200 400"><g transform="translate(100.0 390.0) scale(1.000 1.000) translate(0 -390)" id="cs-ex-happy">
+  <g id="cs-ex-happy-body">
+    <path d="M-16 300 L-22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M16 300 L22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M-40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-46 168 q46 -18 92 0 l14 118 q-60 22 -120 0 Z" fill="#b18cff"/>
+    <path d="M-46 168 q46 -18 92 0 l4 30 q-50 16 -100 0 Z" fill="#4fe3d0" opacity="0.85"/>
+    <path d="M-52 178 q-24 34 -14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <path d="M52 178 q24 34 14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <circle cx="-46" cy="252" r="13" fill="#f6d5b8"/>
+    <circle cx="46" cy="252" r="13" fill="#f6d5b8"/>
+  </g>
+  <g id="cs-ex-happy-head" transform="translate(0 0)">
+    <rect x="-12" y="152" width="24" height="22" fill="#f6d5b8"/>
+    <ellipse cx="0" cy="110" rx="52" ry="58" fill="#f6d5b8"/>
+    <path d="M-56 96 q-6 114.4 10 124.8 l-4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M56 96 q6 114.4 -10 124.8 l4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M-52 94 q0 -65.0 52 -65.0 q52 0 52 65.0 q-20.8 -26.0 -52 -26.0 q-31.2 0 -52 26.0 Z" fill="#3d3d8f"/>
+    <path d="M-23 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M9 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M-11 142 q11 13 22 0" stroke="#1c1420" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+    <ellipse cx="32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+  </g>
+</g></svg><text x="434" y="964" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#9691ab">happy</text></g><g><rect x="576" y="590" width="242" height="370" rx="18" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/><svg x="622" y="620" width="148" height="296" viewBox="0 0 200 400"><g transform="translate(100.0 390.0) scale(1.000 1.000) translate(0 -390)" id="cs-ex-sad">
+  <g id="cs-ex-sad-body">
+    <path d="M-16 300 L-22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M16 300 L22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M-40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-46 168 q46 -18 92 0 l14 118 q-60 22 -120 0 Z" fill="#b18cff"/>
+    <path d="M-46 168 q46 -18 92 0 l4 30 q-50 16 -100 0 Z" fill="#4fe3d0" opacity="0.85"/>
+    <path d="M-52 178 q-24 34 -14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <path d="M52 178 q24 34 14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <circle cx="-46" cy="252" r="13" fill="#f6d5b8"/>
+    <circle cx="46" cy="252" r="13" fill="#f6d5b8"/>
+  </g>
+  <g id="cs-ex-sad-head" transform="translate(0 0)">
+    <rect x="-12" y="152" width="24" height="22" fill="#f6d5b8"/>
+    <ellipse cx="0" cy="110" rx="52" ry="58" fill="#f6d5b8"/>
+    <path d="M-56 96 q-6 114.4 10 124.8 l-4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M56 96 q6 114.4 -10 124.8 l4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M-52 94 q0 -65.0 52 -65.0 q52 0 52 65.0 q-20.8 -26.0 -52 -26.0 q-31.2 0 -52 26.0 Z" fill="#3d3d8f"/>
+    <circle cx="-16" cy="114" r="3.6" fill="#1c1420"/><circle cx="16" cy="114" r="3.6" fill="#1c1420"/><path d="M-24 104 q8 3 14 0" stroke="#1c1420" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M10 104 q8 3 14 0" stroke="#1c1420" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path d="M-10 148 q10 -11 20 0" stroke="#1c1420" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+    <ellipse cx="32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+  </g>
+</g></svg><text x="696" y="964" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#9691ab">sad</text></g><g><rect x="838" y="590" width="242" height="370" rx="18" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/><svg x="884" y="620" width="148" height="296" viewBox="0 0 200 400"><g transform="translate(100.0 390.0) scale(1.000 1.000) translate(0 -390)" id="cs-ex-surprised">
+  <g id="cs-ex-surprised-body">
+    <path d="M-16 300 L-22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M16 300 L22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M-40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-46 168 q46 -18 92 0 l14 118 q-60 22 -120 0 Z" fill="#b18cff"/>
+    <path d="M-46 168 q46 -18 92 0 l4 30 q-50 16 -100 0 Z" fill="#4fe3d0" opacity="0.85"/>
+    <path d="M-52 178 q-24 34 -14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <path d="M52 178 q24 34 14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <circle cx="-46" cy="252" r="13" fill="#f6d5b8"/>
+    <circle cx="46" cy="252" r="13" fill="#f6d5b8"/>
+  </g>
+  <g id="cs-ex-surprised-head" transform="translate(0 0)">
+    <rect x="-12" y="152" width="24" height="22" fill="#f6d5b8"/>
+    <ellipse cx="0" cy="110" rx="52" ry="58" fill="#f6d5b8"/>
+    <path d="M-56 96 q-6 114.4 10 124.8 l-4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M56 96 q6 114.4 -10 124.8 l4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M-52 94 q0 -65.0 52 -65.0 q52 0 52 65.0 q-20.8 -26.0 -52 -26.0 q-31.2 0 -52 26.0 Z" fill="#3d3d8f"/>
+    <circle cx="-16" cy="112" r="5" fill="#1c1420"/><circle cx="16" cy="112" r="5" fill="#1c1420"/>
+    <ellipse cx="0" cy="145" rx="6" ry="8" fill="#1c1420"/>
+    <ellipse cx="-32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+    <ellipse cx="32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+  </g>
+</g></svg><text x="958" y="964" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#9691ab">surprised</text></g><g><rect x="1100" y="590" width="242" height="370" rx="18" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/><svg x="1146" y="620" width="148" height="296" viewBox="0 0 200 400"><g transform="translate(100.0 390.0) scale(1.000 1.000) translate(0 -390)" id="cs-ex-thinking">
+  <g id="cs-ex-thinking-body">
+    <path d="M-16 300 L-22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M16 300 L22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M-40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-46 168 q46 -18 92 0 l14 118 q-60 22 -120 0 Z" fill="#b18cff"/>
+    <path d="M-46 168 q46 -18 92 0 l4 30 q-50 16 -100 0 Z" fill="#4fe3d0" opacity="0.85"/>
+    <path d="M-52 178 q-24 34 -14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <path d="M52 178 q24 34 14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <circle cx="-46" cy="252" r="13" fill="#f6d5b8"/>
+    <circle cx="46" cy="252" r="13" fill="#f6d5b8"/>
+  </g>
+  <g id="cs-ex-thinking-head" transform="translate(0 0)">
+    <rect x="-12" y="152" width="24" height="22" fill="#f6d5b8"/>
+    <ellipse cx="0" cy="110" rx="52" ry="58" fill="#f6d5b8"/>
+    <path d="M-56 96 q-6 114.4 10 124.8 l-4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M56 96 q6 114.4 -10 124.8 l4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M-52 94 q0 -65.0 52 -65.0 q52 0 52 65.0 q-20.8 -26.0 -52 -26.0 q-31.2 0 -52 26.0 Z" fill="#3d3d8f"/>
+    <circle cx="-16" cy="112" r="3.4" fill="#1c1420"/><circle cx="16" cy="109" r="3.4" fill="#1c1420"/>
+    <path d="M-9 145 q9 -4 16 2" stroke="#1c1420" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+    <ellipse cx="32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+  </g>
+</g></svg><text x="1220" y="964" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#9691ab">thinking</text></g><g><rect x="1362" y="590" width="242" height="370" rx="18" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/><svg x="1408" y="620" width="148" height="296" viewBox="0 0 200 400"><g transform="translate(100.0 390.0) scale(1.000 1.000) translate(0 -390)" id="cs-ex-wink">
+  <g id="cs-ex-wink-body">
+    <path d="M-16 300 L-22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M16 300 L22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M-40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-46 168 q46 -18 92 0 l14 118 q-60 22 -120 0 Z" fill="#b18cff"/>
+    <path d="M-46 168 q46 -18 92 0 l4 30 q-50 16 -100 0 Z" fill="#4fe3d0" opacity="0.85"/>
+    <path d="M-52 178 q-24 34 -14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <path d="M52 178 q24 34 14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <circle cx="-46" cy="252" r="13" fill="#f6d5b8"/>
+    <circle cx="46" cy="252" r="13" fill="#f6d5b8"/>
+  </g>
+  <g id="cs-ex-wink-head" transform="translate(0 0)">
+    <rect x="-12" y="152" width="24" height="22" fill="#f6d5b8"/>
+    <ellipse cx="0" cy="110" rx="52" ry="58" fill="#f6d5b8"/>
+    <path d="M-56 96 q-6 114.4 10 124.8 l-4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M56 96 q6 114.4 -10 124.8 l4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M-52 94 q0 -65.0 52 -65.0 q52 0 52 65.0 q-20.8 -26.0 -52 -26.0 q-31.2 0 -52 26.0 Z" fill="#3d3d8f"/>
+    <path d="M-23 112 q7 -8 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="16" cy="112" r="4" fill="#1c1420"/>
+    <path d="M-8 142 q8 6 16 0" stroke="#1c1420" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+    <ellipse cx="32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+  </g>
+</g></svg><text x="1482" y="964" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#9691ab">wink</text></g><g><rect x="1624" y="590" width="242" height="370" rx="18" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/><svg x="1670" y="620" width="148" height="296" viewBox="0 0 200 400"><g transform="translate(100.0 390.0) scale(1.000 1.000) translate(0 -390)" id="cs-ex-love">
+  <g id="cs-ex-love-body">
+    <path d="M-16 300 L-22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M16 300 L22 382" stroke="#2b3245" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M-40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M40 380 h28" stroke="#191d29" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-46 168 q46 -18 92 0 l14 118 q-60 22 -120 0 Z" fill="#b18cff"/>
+    <path d="M-46 168 q46 -18 92 0 l4 30 q-50 16 -100 0 Z" fill="#4fe3d0" opacity="0.85"/>
+    <path d="M-52 178 q-24 34 -14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <path d="M52 178 q24 34 14 74" stroke="#b18cff" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <circle cx="-46" cy="252" r="13" fill="#f6d5b8"/>
+    <circle cx="46" cy="252" r="13" fill="#f6d5b8"/>
+  </g>
+  <g id="cs-ex-love-head" transform="translate(0 0)">
+    <rect x="-12" y="152" width="24" height="22" fill="#f6d5b8"/>
+    <ellipse cx="0" cy="110" rx="52" ry="58" fill="#f6d5b8"/>
+    <path d="M-56 96 q-6 114.4 10 124.8 l-4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M56 96 q6 114.4 -10 124.8 l4 -46.800000000000004 Z" fill="#3d3d8f"/><path d="M-52 94 q0 -65.0 52 -65.0 q52 0 52 65.0 q-20.8 -26.0 -52 -26.0 q-31.2 0 -52 26.0 Z" fill="#3d3d8f"/>
+    <path d="M-23 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M9 112 q7 -9 14 0" stroke="#1c1420" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M-11 142 q11 13 22 0" stroke="#1c1420" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+    <ellipse cx="32" cy="132" rx="7" ry="4" fill="#e88a8a" opacity="0.45"/>
+  </g>
+</g></svg><text x="1744" y="964" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#9691ab">love</text></g></svg>
